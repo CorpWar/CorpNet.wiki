@@ -4,6 +4,6 @@ There are two implementation at the moment. The first are a good old Client<->Se
 
 There are some examples how to use this in the source test code. [Test exampels](https://github.com/CorpWar/CorpNet/tree/master/test/net/corpwar/lib/corpnet/chat).
 
-# Client <-> Server
+## Client <-> Server
 
 
