@@ -13,5 +13,5 @@ Reliable-UDP library that work great with games and application that need both r
 
 # Quickstart
 
-* Download CorpNet
+* [Downlod CorpNet](https://github.com/CorpWar/CorpNet/wiki/Getting-started)
 * How to use it
