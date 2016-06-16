@@ -77,3 +77,5 @@ The server can do a lot more. It can ether send the same message to all the clie
 All of those calls can be done on byte level if you want to handle your own transformation.
 
 ## Peer-to-Peer
+
+Implementation not fully done yet, get back to this when it works as I want it.
