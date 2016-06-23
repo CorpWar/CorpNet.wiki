@@ -1,12 +1,14 @@
 # Background information
 
-There are two implementation at the moment. The first are a good old Client <-> Server implementation. Just set up a server and let the clients connect to it. The second is Peer-to-Peer implementation. At the moment the implementation are done so that every peer get connected to every other peer. This isn't always the default behavior wanted. I need to figure out how to use this. Below can you read how to use the two implementations. But in short. If you want a dedicated server you go with client <-> server and if you want the client to be both server and client you go with peer-to-peer instead. You can use both if needed.
+There are three ways to use this library, you can mix these types also.The first are a good old Client <-> Server implementation. Just set up a server and let the clients connect to it. The second is Peer-to-Peer implementation. You set up a peer and other can connect to that one or other peers as long as they know the ip and port. The third one is a PeerToPeer with a master server that can handle hole punching. Hole punching is used when peers are behind nat(own router) and need to find each other over internet without needing to port forwarding in there router. 
+
+Below can you read how to use these three technics. But in short. If you want a dedicated server you go with client <-> server and if you want the client to be both server and client you go with peer-to-peer instead. You can use both if needed.
 
 There are some examples how to use this in the source test code. [Test exampels](https://github.com/CorpWar/CorpNet/tree/master/test/net/corpwar/lib/corpnet/chat).
 
 ## Client <-> Server
 
-To get started with the server you need to create it. If no parameters are used the server will listen on 127.0.0.1 and on port 7854 with max 8 connections. Waiting queue are off as default. They are used if you want a server that can be full and people should wait in a queue to get in when other people are logging off.
+To get started with the server you need to create it. If no parameters are used the server will listen on 127.0.0.1 and on port 7854 with max 8 connections. Waiting queue are off as default. They are used if you want a server that can be full and people should wait in a queue to get in when other people are logging off or get disconnected. Don't use local ip when you need connection from other computers.
 
 ```
 Server server = new Server();
@@ -78,4 +80,3 @@ All of those calls can be done on byte level if you want to handle your own tran
 
 ## Peer-to-Peer
 
-Implementation not fully done yet, get back to this when it works as I want it.
