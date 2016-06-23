@@ -14,4 +14,7 @@ Reliable-UDP library that work great with games and application that need both r
 # Quickstart
 
 * [Downlod CorpNet](https://github.com/CorpWar/CorpNet/wiki/Getting-started)
-* How to use it
+* [How to use it](https://github.com/CorpWar/CorpNet/wiki/How-to-use)
+** [Client <-> Server](https://github.com/CorpWar/CorpNet/wiki/Client-Server)
+** [PeerToPeer](https://github.com/CorpWar/CorpNet/wiki/Peer-To-Peer)
+** [PeerToPeer with Master Server](https://github.com/CorpWar/CorpNet/wiki/PeerToPeer-with-Master-Server)
