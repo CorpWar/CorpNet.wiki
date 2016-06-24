@@ -5,13 +5,13 @@ The easiest way to get started is to add this library to your maven or gradle fi
 <dependency>
     <groupId>net.corpwar.lib</groupId>
     <artifactId>corpnet</artifactId>
-    <version>1.7.0</version>
+    <version>1.8.0</version>
 </dependency>
 ```````
 
 ## Gradle
 ```````
-compile 'net.corpwar.lib:corpnet:1.7.0'
+compile 'net.corpwar.lib:corpnet:1.87.0'
 ```````
 
 ## Direkt download
