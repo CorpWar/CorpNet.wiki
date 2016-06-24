@@ -11,7 +11,7 @@ The easiest way to get started is to add this library to your maven or gradle fi
 
 ## Gradle
 ```````
-compile 'net.corpwar.lib:corpnet:1.87.0'
+compile 'net.corpwar.lib:corpnet:1.8.0'
 ```````
 
 ## Direkt download
